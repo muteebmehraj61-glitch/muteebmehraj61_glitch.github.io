@@ -1,0 +1,220 @@
+/* MUTEEB MEHRAJS EDU. */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7fc;
+    color: #172033;
+    line-height: 1.6;
+}
+
+/* HEADER */
+
+header {
+    background: #071b3d;
+    color: white;
+    padding: 18px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+/* LOGO */
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    color: white;
+}
+
+.logo-icon {
+    width: 65px;
+    height: 65px;
+    background: #d4af37;
+    color: #071b3d;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.logo-text {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.logo-text small {
+    display: block;
+    color: #d4af37;
+    letter-spacing: 4px;
+}
+
+/* NAVIGATION */
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #d4af37;
+}
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 500px;
+    background: linear-gradient(135deg, #071b3d, #102c59);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 19px;
+    max-width: 700px;
+    margin-bottom: 30px;
+    color: #dbeafe;
+}
+
+/* BUTTON */
+
+.btn {
+    display: inline-block;
+    background: #d4af37;
+    color: #071b3d;
+    padding: 14px 30px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+/* GENERAL SECTIONS */
+
+section {
+    padding: 70px 7%;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 32px;
+    color: #071b3d;
+    margin-bottom: 25px;
+}
+
+section p {
+    max-width: 850px;
+    margin: auto;
+}
+
+/* COURSES */
+
+.courses-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.course-card {
+    background: white;
+    padding: 30px 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.course-card:hover {
+    transform: translateY(-8px);
+}
+
+.course-card h3 {
+    color: #102c59;
+    margin-bottom: 12px;
+}
+
+/* CONTACT */
+
+#contact {
+    background: #e8eef8;
+}
+
+/* FOOTER */
+
+footer {
+    background: #071b3d;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+footer p {
+    color: #d4af37;
+}
+
+/* MOBILE DESIGN */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    section {
+        padding: 45px 5%;
+    }
+}
