@@ -259,3 +259,20 @@ footer {
    style="position:fixed; bottom:20px; right:20px; background:#25D366; color:white; padding:14px 20px; border-radius:50px; text-decoration:none; font-weight:bold; z-index:9999;">
   WhatsApp Us
 </a>
+<section id="registration" style="padding:50px 20px; text-align:center; background:#f4f7fc;">
+  <h2>Student Registration</h2>
+  <p>Register with MUTEEB MEHRAJS EDU.</p>
+
+  <form onsubmit="event.preventDefault(); const f=this; const msg='Hello! New Student Registration:%0AName: '+encodeURIComponent(f.student.value)+'%0AClass: '+encodeURIComponent(f.studentClass.value)+'%0APhone: '+encodeURIComponent(f.phone.value)+'%0AEmail: '+encodeURIComponent(f.email.value); window.open('https://wa.me/919149934029?text='+msg,'_blank');">
+
+    <input name="student" placeholder="Student Name" required style="padding:12px;margin:8px;width:80%;max-width:350px;"><br>
+
+    <input name="studentClass" placeholder="Class" required style="padding:12px;margin:8px;width:80%;max-width:350px;"><br>
+
+    <input name="phone" type="tel" placeholder="Phone Number" required style="padding:12px;margin:8px;width:80%;max-width:350px;"><br>
+
+    <input name="email" type="email" placeholder="Email Address" style="padding:12px;margin:8px;width:80%;max-width:350px;"><br>
+
+    <button type="submit" style="background:#102b50;color:white;padding:14px 30px;border:0;border-radius:8px;cursor:pointer;">Submit Registration</button>
+  </form>
+</section>
