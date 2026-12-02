@@ -89,6 +89,16 @@ footer{background:#071b3b;color:white;text-align:center;padding:30px 15px}
 </footer>
 
 <a class="whatsapp" href="https://wa.me/91YOURNUMBER" target="_blank">WhatsApp Us</a>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 
+<script>
+const SUPABASE_URL = sb_publishable_OLwgzC7syhTjdgGrAOX3CA_CaQpPPwp;
+const SUPABASE_KEY = "PASTE_YOUR_PUBLISHABLE_KEY_HERE";
+
+const supabaseClient = window.supabase.createClient(
+  SUPABASE_URL,
+  SUPABASE_KEY
+);
+</script>
 </body>
 </html>
