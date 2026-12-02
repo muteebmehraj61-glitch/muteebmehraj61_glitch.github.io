@@ -3,285 +3,92 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>MUTEEB MEHRAJS EDU.</title>
-
+<title>MUTEEB MEHRAJS EDU. | Learn • Grow • Succeed</title>
+<meta name="description" content="MUTEEB MEHRAJS EDU. - Education, study materials and skill development.">
 <style>
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  scroll-behavior: smooth;
-}
-
-body {
-  font-family: Arial, sans-serif;
-  background: #f5f7fc;
-  color: #172033;
-}
-
-header {
-  background: #101827;
-  color: white;
-  padding: 20px 7%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 15px;
-}
-
-.logo {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-}
-
-.logo-box {
-  background: #f5b942;
-  color: #101827;
-  padding: 14px;
-  border-radius: 12px;
-  font-weight: bold;
-  font-size: 22px;
-}
-
-.logo h2 {
-  font-size: 19px;
-}
-
-.logo p {
-  color: #f5b942;
-  letter-spacing: 3px;
-  font-size: 11px;
-  margin-top: 5px;
-}
-
-nav a {
-  color: white;
-  text-decoration: none;
-  margin: 8px;
-  font-weight: bold;
-}
-
-nav a:hover {
-  color: #f5b942;
-}
-
-.hero {
-  min-height: 570px;
-  background: linear-gradient(135deg, #101d45, #0759d5, #1598ed);
-  color: white;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  text-align: center;
-  padding: 60px 20px;
-}
-
-.hero h1 {
-  font-size: 45px;
-  max-width: 850px;
-  margin-bottom: 25px;
-}
-
-.hero p {
-  font-size: 19px;
-  margin-bottom: 30px;
-}
-
-.btn {
-  display: inline-block;
-  background: #f5b942;
-  color: #101827;
-  padding: 16px 30px;
-  border-radius: 30px;
-  text-decoration: none;
-  font-weight: bold;
-}
-
-section {
-  padding: 75px 8%;
-  text-align: center;
-}
-
-section h2 {
-  font-size: 32px;
-  margin-bottom: 25px;
-  color: #10234c;
-}
-
-.about p {
-  max-width: 750px;
-  margin: auto;
-  line-height: 1.8;
-  font-size: 17px;
-}
-
-.course-container {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 25px;
-  margin-top: 35px;
-}
-
-.course-card {
-  background: white;
-  padding: 35px 20px;
-  border-radius: 15px;
-  box-shadow: 0 5px 20px rgba(0,0,0,0.08);
-  transition: 0.3s;
-}
-
-.course-card:hover {
-  transform: translateY(-8px);
-}
-
-.course-card h3 {
-  color: #0759d5;
-  margin-bottom: 15px;
-}
-
-.course-card p {
-  line-height: 1.6;
-}
-
-.contact {
-  background: #e8efff;
-}
-
-.contact p {
-  margin: 12px;
-  font-size: 17px;
-}
-
-footer {
-  background: #101827;
-  color: white;
-  text-align: center;
-  padding: 25px;
-}
-
-@media(max-width: 600px) {
-  header {
-    justify-content: center;
-    text-align: center;
-  }
-
-  .hero h1 {
-    font-size: 32px;
-  }
-
-  nav a {
-    display: inline-block;
-    margin: 8px;
-  }
-}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,sans-serif;background:#f5f7fc;color:#17243c;line-height:1.6}
+header{background:#071b3b;color:white;padding:18px 7%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
+.logo{font-size:22px;font-weight:bold;color:#e6bd62}
+nav a{color:white;text-decoration:none;margin:8px;font-size:14px}
+.hero{background:linear-gradient(120deg,#071b3b,#123d70);color:white;text-align:center;padding:85px 20px}
+.hero h1{font-size:38px;color:#edc66e;margin-bottom:15px}
+.hero p{max-width:650px;margin:auto}
+.btn{display:inline-block;background:#e5b957;color:#071b3b;padding:12px 25px;border-radius:6px;text-decoration:none;font-weight:bold;margin-top:22px}
+section{padding:60px 8%;text-align:center}
+h2{color:#0a2850;font-size:29px;margin-bottom:20px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;margin-top:30px}
+.card{background:white;padding:28px 20px;border-radius:12px;box-shadow:0 4px 18px #00000012}
+.card h3{color:#123d70;margin-bottom:10px}
+.founder{display:flex;align-items:center;justify-content:center;gap:35px;flex-wrap:wrap;text-align:left}
+.founder img{width:230px;height:260px;object-fit:cover;border-radius:14px;border:4px solid #e5b957}
+.founder-info{max-width:450px}
+footer{background:#071b3b;color:white;text-align:center;padding:30px 15px}
+.whatsapp{position:fixed;bottom:20px;right:20px;background:#25d366;color:white;padding:14px 18px;border-radius:30px;text-decoration:none;font-weight:bold;box-shadow:0 3px 12px #0004}
+@media(max-width:600px){header{justify-content:center;gap:12px}.hero h1{font-size:29px}nav{text-align:center}}
 </style>
 </head>
-
 <body>
 
 <header>
-  <div class="logo">
-    <div class="logo-box">MM</div>
-    <div>
-      <h2>MUTEEB MEHRAJS EDU.</h2>
-      <p>LEARN • GROW • SUCCEED</p>
-    </div>
-  </div>
-
-  <nav>
-    <a href="#home">Home</a>
-    <a href="#about">About</a>
-    <a href="#courses">Courses</a>
-    <a href="#contact">Contact</a>
-  </nav>
+<div class="logo">MUTEEB MEHRAJS EDU.</div>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#founder">Founder</a>
+<a href="#courses">Courses</a>
+<a href="#contact">Contact</a>
+</nav>
 </header>
 
-<section class="hero" id="home">
-  <h1>Welcome to MUTEEB MEHRAJS EDU.</h1>
-  <p>Your journey towards knowledge, excellence and success starts here.</p>
-  <a href="#courses" class="btn">Explore Courses</a>
+<div class="hero" id="home">
+<h1>Welcome to MUTEEB MEHRAJS EDU.</h1>
+<p>Empowering Students Through Quality Education, Knowledge and Skills.</p>
+<p>Learn Today. Lead Tomorrow.</p>
+<a href="#courses" class="btn">Explore Courses</a>
+<a href="#contact" class="btn">Contact Us</a>
+</div>
+
+<section id="about">
+<h2>About Us</h2>
+<p>MUTEEB MEHRAJS EDU. is dedicated to supporting students through education, study materials and skill development.</p>
 </section>
 
-<section class="about" id="about">
-  <h2>About Us</h2>
-  <p>
-    MUTEEB MEHRAJS EDU. is dedicated to providing
-    quality education, helpful learning resources
-    and opportunities for students to grow.
-    Our mission is to make learning simple,
-    accessible and successful for everyone.
-  </p>
+<section id="founder">
+<h2>Meet Our Founder</h2>
+<div class="founder">
+<img src="Muteebs.jpg" alt="Founder Muteeb Mehraj">
+<div class="founder-info">
+<h3>MUTEEB MEHRAJ</h3>
+<p><strong>Founder & Director</strong></p>
+<p>Our mission is to make learning accessible, meaningful and inspiring for every student.</p>
+</div>
+</div>
 </section>
 
 <section id="courses">
-  <h2>Our Courses</h2>
-
-  <div class="course-container">
-
-    <div class="course-card">
-      <h3>School Education</h3>
-      <p>Build strong academic foundations.</p>
-    </div>
-
-    <div class="course-card">
-      <h3>Study Materials</h3>
-      <p>Learn with helpful educational resources.</p>
-    </div>
-
-    <div class="course-card">
-      <h3>Online Learning</h3>
-      <p>Learn anytime and anywhere.</p>
-    </div>
-
-    <div class="course-card">
-      <h3>Skill Development</h3>
-      <p>Develop new skills and build your future.</p>
-    </div>
-
-  </div>
+<h2>Our Courses</h2>
+<div class="cards">
+<div class="card"><h3>School Education</h3><p>Build strong academic foundations.</p></div>
+<div class="card"><h3>Study Materials</h3><p>Access useful learning resources and notes.</p></div>
+<div class="card"><h3>Online Learning</h3><p>Learn at your own pace.</p></div>
+<div class="card"><h3>Skill Development</h3><p>Develop knowledge and practical skills.</p></div>
+</div>
 </section>
-<section id="founder" style="padding:50px 20px;text-align:center;background:#101827;color:white;">
-  <h2 style="color:#d4af37;">Meet the Founder</h2>
-  <img src="Muteebs.jpg" alt="MUTEEB MEHRAJS EDU Founder" style="width:220px;height:220px;object-fit:cover;border-radius:50%;border:5px solid #d4af37;">
-  <h3>Muteeb Mehraj</h3>
-  <p>Founder of MUTEEB MEHRAJS EDU.</p>
-  <p>Dedicated to helping students learn and grow.</p>
-</section>
-<section class="contact" id="contact">
-  <h2>Contact Us</h2>
-  <p>Welcome to MUTEEB MEHRAJS EDU.</p>
-  <p>We are here to help you learn and grow.</p>
+
+<section id="contact">
+<h2>Contact Us</h2>
+<p>Have questions? We would love to hear from you.</p>
+<p>Email: Add your email address</p>
 </section>
 
 <footer>
-  <p>© 2026 MUTEEB MEHRAJS EDU. All Rights Reserved.</p>
+<h3>MUTEEB MEHRAJS EDU.</h3>
+<p>Learn • Grow • Succeed</p>
+<p>© 2026 MUTEEB MEHRAJS EDU. All Rights Reserved.</p>
 </footer>
 
-<a href="https://wa.me/919149934029?text=Hello%21%20I%20am%20interested%20in%20your%20educational%20services."
-   target="_blank"
-   style="position:fixed; bottom:20px; right:20px; background:#25D366; color:white; padding:14px 20px; border-radius:50px; text-decoration:none; font-weight:bold; z-index:9999;">
-  WhatsApp Us
-</a>
-<section id="registration" style="padding:50px 20px; text-align:center; background:#f4f7fc;">
-  <h2>Student Registration</h2>
-  <p>Register with MUTEEB MEHRAJS EDU.</p>
+<a class="whatsapp" href="https://wa.me/91YOURNUMBER" target="_blank">WhatsApp Us</a>
 
-  <form onsubmit="event.preventDefault(); const f=this; const msg='Hello! New Student Registration:%0AName: '+encodeURIComponent(f.student.value)+'%0AClass: '+encodeURIComponent(f.studentClass.value)+'%0APhone: '+encodeURIComponent(f.phone.value)+'%0AEmail: '+encodeURIComponent(f.email.value); window.open('https://wa.me/919149934029?text='+msg,'_blank');">
-
-    <input name="student" placeholder="Student Name" required style="padding:12px;margin:8px;width:80%;max-width:350px;"><br>
-
-    <input name="studentClass" placeholder="Class" required style="padding:12px;margin:8px;width:80%;max-width:350px;"><br>
-
-    <input name="phone" type="tel" placeholder="Phone Number" required style="padding:12px;margin:8px;width:80%;max-width:350px;"><br>
-
-    <input name="email" type="email" placeholder="Email Address" style="padding:12px;margin:8px;width:80%;max-width:350px;"><br>
-
-    <button type="submit" style="background:#102b50;color:white;padding:14px 30px;border:0;border-radius:8px;cursor:pointer;">Submit Registration</button>
-  </form>
-</section>
-
-  </body>
+</body>
 </html>
