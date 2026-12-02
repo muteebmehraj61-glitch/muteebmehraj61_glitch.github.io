@@ -1,114 +1,258 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MUTEEB MEHRAJS EDU.</title>
 
- <title>Muteeb Mehraj | MUTEEB MEHRAJS EDU.</title>
-<meta name="description" content="Official website of Muteeb Mehraj, featuring MUTEEB MEHRAJS EDU. and educational resources to learn, grow and succeed.">
-    <link rel="stylesheet" href="style.css">
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f7fc;
+  color: #172033;
+}
+
+header {
+  background: #101827;
+  color: white;
+  padding: 20px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo-box {
+  background: #f5b942;
+  color: #101827;
+  padding: 14px;
+  border-radius: 12px;
+  font-weight: bold;
+  font-size: 22px;
+}
+
+.logo h2 {
+  font-size: 19px;
+}
+
+.logo p {
+  color: #f5b942;
+  letter-spacing: 3px;
+  font-size: 11px;
+  margin-top: 5px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 8px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #f5b942;
+}
+
+.hero {
+  min-height: 570px;
+  background: linear-gradient(135deg, #101d45, #0759d5, #1598ed);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.hero h1 {
+  font-size: 45px;
+  max-width: 850px;
+  margin-bottom: 25px;
+}
+
+.hero p {
+  font-size: 19px;
+  margin-bottom: 30px;
+}
+
+.btn {
+  display: inline-block;
+  background: #f5b942;
+  color: #101827;
+  padding: 16px 30px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+section {
+  padding: 75px 8%;
+  text-align: center;
+}
+
+section h2 {
+  font-size: 32px;
+  margin-bottom: 25px;
+  color: #10234c;
+}
+
+.about p {
+  max-width: 750px;
+  margin: auto;
+  line-height: 1.8;
+  font-size: 17px;
+}
+
+.course-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  margin-top: 35px;
+}
+
+.course-card {
+  background: white;
+  padding: 35px 20px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.course-card:hover {
+  transform: translateY(-8px);
+}
+
+.course-card h3 {
+  color: #0759d5;
+  margin-bottom: 15px;
+}
+
+.course-card p {
+  line-height: 1.6;
+}
+
+.contact {
+  background: #e8efff;
+}
+
+.contact p {
+  margin: 12px;
+  font-size: 17px;
+}
+
+footer {
+  background: #101827;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
+@media(max-width: 600px) {
+  header {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .hero h1 {
+    font-size: 32px;
+  }
+
+  nav a {
+    display: inline-block;
+    margin: 8px;
+  }
+}
+</style>
 </head>
 
 <body>
 
-    <!-- HEADER -->
-    <header>
+<header>
+  <div class="logo">
+    <div class="logo-box">MM</div>
+    <div>
+      <h2>MUTEEB MEHRAJS EDU.</h2>
+      <p>LEARN • GROW • SUCCEED</p>
+    </div>
+  </div>
 
-        <a href="#" class="logo">
-            <div class="logo-icon">MM</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#courses">Courses</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
 
-            <div class="logo-text">
-                MUTEEB MEHRAJS EDU.
-                <small>LEARN • GROW • SUCCEED</small>
-            </div>
-        </a>
+<section class="hero" id="home">
+  <h1>Welcome to MUTEEB MEHRAJS EDU.</h1>
+  <p>Your journey towards knowledge, excellence and success starts here.</p>
+  <a href="#courses" class="btn">Explore Courses</a>
+</section>
 
-        <nav>
-            <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#courses">Courses</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
-
-    </header>
-
-    <!-- HOME -->
-    <section class="hero" id="home">
-
-        <h1>Welcome to MUTEEB MEHRAJS EDU.</h1>
-
-        <p>
-            Your journey towards knowledge, excellence
-            and success starts here.
-        </p>
-
-        <a href="#courses" class="btn">
-            Explore Courses
-        </a>
-
-    </section>
-
-    <!-- ABOUT -->
-    <section id="about">
-
+<section class="about" id="about">
   <h2>About Us</h2>
+  <p>
+    MUTEEB MEHRAJS EDU. is dedicated to providing
+    quality education, helpful learning resources
+    and opportunities for students to grow.
+    Our mission is to make learning simple,
+    accessible and successful for everyone.
+  </p>
+</section>
 
-        <p>
-            MUTEEB MEHRAJS EDU. is dedicated to providing
-            quality education and helping students achieve
-            their academic goals.
-        </p>
+<section id="courses">
+  <h2>Our Courses</h2>
 
-    </section>
+  <div class="course-container">
 
-    <!-- COURSES -->
-    <section id="courses">
+    <div class="course-card">
+      <h3>School Education</h3>
+      <p>Build strong academic foundations.</p>
+    </div>
 
-        <h2>Our Courses</h2>
+    <div class="course-card">
+      <h3>Study Materials</h3>
+      <p>Learn with helpful educational resources.</p>
+    </div>
 
-        <p>Explore our learning opportunities.</p>
+    <div class="course-card">
+      <h3>Online Learning</h3>
+      <p>Learn anytime and anywhere.</p>
+    </div>
 
-        <div class="courses-container">
+    <div class="course-card">
+      <h3>Skill Development</h3>
+      <p>Develop new skills and build your future.</p>
+    </div>
 
-            <div class="course-card">
-                <h3>School Education</h3>
-                <p>Build strong academic foundations.</p>
-            </div>
+  </div>
+</section>
 
-            <div class="course-card">
-                <h3>Study Materials</h3>
-                <p>Learn with helpful educational resources.</p>
-            </div>
+<section class="contact" id="contact">
+  <h2>Contact Us</h2>
+  <p>Welcome to MUTEEB MEHRAJS EDU.</p>
+  <p>We are here to help you learn and grow.</p>
+</section>
 
-            <div class="course-card">
-                <h3>Online Learning</h3>
-                <p>Learn anytime and anywhere.</p>
-            </div>
-
-        </div>
-
-    </section>
-
-    <!-- CONTACT -->
-    <section id="contact">
-
-        <h2>Contact Us</h2>
-
-        <p>
-            Welcome to MUTEEB MEHRAJS EDU.
-            We are here to help you learn and grow.
-        </p>
-
-    </section>
-
-    <!-- FOOTER -->
-    <footer>
-
-        <p>© 2026 MUTEEB MEHRAJS EDU. All Rights Reserved.</p>
-
-    </footer>
+<footer>
+  <p>© 2026 MUTEEB MEHRAJS EDU. All Rights Reserved.</p>
+</footer>
 
 </body>
 </html>
