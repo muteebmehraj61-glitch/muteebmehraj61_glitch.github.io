@@ -218,3 +218,122 @@ footer p {
         padding: 45px 5%;
     }
 }
+
+/* ===== PREMIUM WEBSITE DESIGN ===== */
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7fc;
+    color: #172033;
+}
+
+header {
+    background: #101c3a;
+    color: white;
+    padding: 20px 5%;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+header a {
+    color: white;
+    text-decoration: none;
+}
+
+.hero {
+    background: linear-gradient(135deg, #10234e, #2563eb);
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+    border-radius: 0 0 25px 25px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+}
+
+button {
+    background: #fbbf24;
+    color: #101c3a;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #f59e0b;
+}
+
+section {
+    padding: 45px 5%;
+}
+
+a {
+    transition: 0.3s;
+}
+
+footer {
+    background: #101c3a;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+
+/* MOBILE RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+  header {
+    padding: 15px 20px;
+    text-align: center;
+  }
+
+  nav {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .hero {
+    padding: 60px 15px;
+  }
+
+  .hero h1 {
+    font-size: 30px;
+  }
+
+  .hero p {
+    font-size: 16px;
+  }
+
+  section {
+    padding: 35px 5%;
+  }
+
+  button {
+    max-width: 100%;
+  }
+
+  footer {
+    padding: 20px 10px;
+  }
+}
+
+/* SMOOTH WEBSITE EFFECTS */
+
+html {
+  scroll-behavior: smooth;
+}
+
+button,
+a {
+  transition: 0.3s ease;
+}
+
++
